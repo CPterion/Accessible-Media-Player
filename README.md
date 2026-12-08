@@ -22,3 +22,6 @@ This video player is controlled by facial expressions and actions. A well-lit en
 - Head turn: playback seek (left: rewind, right: seek forward)
 - Face detection: for playing of video
 - Open mouth: to disable face detection playing (toggle command)
+
+## Troubleshooting
+- If the drag and drop doesn't work, the terminal must not be in Administrator mode.
